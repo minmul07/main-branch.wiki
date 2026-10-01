@@ -8,7 +8,6 @@
 
 ## 관련 자료
 
-- [원본 Notion](https://app.notion.com/p/3e9c6339ee0f818d83cbf3f662fbdd72): 초기 제품 정의·설계와 의사결정 근거
 - [저장소](https://github.com/minmul07/main-branch): 소스 코드와 README
 - [프로젝트 문서](https://github.com/minmul07/main-branch/tree/main/docs): 코드 버전과 함께 관리하는 구현·설치·기여 문서
 - [GitHub Issues](https://github.com/minmul07/main-branch/issues): 실제 구현 작업과 진행 상태
